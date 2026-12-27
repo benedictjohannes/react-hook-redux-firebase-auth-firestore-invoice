@@ -1,3 +1,5 @@
+> **Archived.** This is kept as a memory from my learning days and is no longer maintained. The invoice app (the `encelerate` branch) now lives at [encelerate-invoice](https://github.com/benedictjohannes/encelerate-invoice).
+
 # What's this?
 
 This web-app is created with Firebase platform. The master branch is only the project bootstrap that connect Firebase's services (Firestore database and auth system) to the application. The master branch can be reused as boilerplate in creating Firebase webapps, while the encelerate branch is the full invoice system.
